@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SecureCheck | Home</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background:
+                linear-gradient(
+                    rgba(76, 84, 102, 0.88),
+                    rgba(40, 49, 71, 0.88)
+                ),
+                url("{{ url_for('static', filename='image/img.jpg') }}");
+            background-size: cover;
+            background-position: center;
+            color: white;
+            height: 100vh;
+        }
+
+        /* Brand (Top Left) */
+        .brand {
+            position: fixed;
+            top: 20px;
+            left: 30px;
+            font-size: 22px;
+            font-weight: bold;
+            color: #22c55e;
+            letter-spacing: 1px;
+        }
+
+        /* Top Bar */
+        .topbar {
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: 100%;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: flex-end;
+            box-sizing: border-box;
+        }
+
+        .logout {
+            background: #64a87eff;
+            color: white;
+            padding: 10px 18px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .logout:hover {
+            background: #b91c1c;
+        }
+
+        /* Center Container */
+        .container {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Main Card */
+        .card {
+            background: rgba(30, 41, 59, 0.95);
+            padding: 45px;
+            border-radius: 12px;
+            width: 360px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+        }
+
+        .card h1 {
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            opacity: 0.85;
+            margin-bottom: 25px;
+        }
+
+        .card a {
+            display: block;
+            margin-top: 15px;
+            padding: 12px;
+            background: #22c55e;
+            color: black;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+
+        .card a:hover {
+            background: #16a34a;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Brand -->
+    <div class="brand">🛡️ SecureCheck</div>
+
+    <!-- Top Bar -->
+    <div class="topbar">
+        <a href="/logout" class="logout">🚪 Logout</a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="card">
+            <h1>Security Portal</h1>
+            <p>Cybersecurity Log Monitoring & Threat Detection</p>
+
+            <a href="/dashboard">📊 View Dashboard</a>
+            <a href="/download">📦 Simulate Data Download</a>
+        </div>
+    </div>
+
+</body>
+</html>
